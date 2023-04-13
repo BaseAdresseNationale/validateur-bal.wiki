@@ -33,7 +33,7 @@ La clé d'interopérabilité est une chaîne de caractères unique qui permet d'
 
 > Nom du champ alternatifs tolérées : `cle_intero`, `cle_interro`
 
-### Règles de validation :
+**Règles de validation :**
 
 - La valeur doit être correcte : On vérifie si la clé d'interopérabilité est structurée correctement (ex: code commune, code voie, numéro d'adresse).
 - La clé d’interopérabilité doit être en minuscules : On vérifie que la clé d'interopérabilité est en minuscules.
@@ -54,7 +54,7 @@ Le champ "commune_insee" correspond au code INSEE de la commune dans laquelle se
 
 >Nom alternative du champ toléré :  'commune_in'.
 
-### Règles de validation :
+**Règles de validation :**
 
 1.  La valeur doit être un code INSEE valide ayant existé : On vérifie si le champ commune_insee correspond à un code INSEE valide dans la base de données des communes.
 2.  La valeur ne doit pas être un code INSEE d'une commune ancienne : On vérifie si le champ commune_insee ne correspond pas à un code INSEE d'une commune ancienne.
@@ -68,7 +68,7 @@ Le champ `commune_nom` est utilisé pour indiquer le nom de la commune associée
 
 >Nom alternative du champ toléré :  `commune_no`.
 >
-### Règles de validation : 
+**Règles de validation : **
 Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 > Les alternatives régionales sont gérées
@@ -80,7 +80,7 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 Le champ `commune_deleguee_nom` est utilisé pour indiquer le nom de la commune déléguée associée à l'adresse, si applicable. Il est utile pour faciliter la compréhension des adresses et éviter les erreurs de localisation dans les cas où une commune a été fusionnée avec une autre et a le statut de commune déléguée.
 
-### Règles de validation :
+**Règles de validation :**
 Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 > Les alternatives régionales sont gérées
@@ -92,7 +92,7 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 Le champ "commune_deleguee_insee" correspond au code INSEE de la commune déléguée associée à l'adresse, si applicable.
 
-### Règles de validation :
+**Règles de validation :**
 
 - La valeur doit être un code INSEE valide ayant existé : On vérifie si le champ commune_deleguee_insee correspond à un code INSEE valide dans la base de données des communes.
 - La valeur ne doit pas correspondre à une commune actuelle dont le chef-lieu n'est pas une commune déléguée : On vérifie si le champ commune_deleguee_insee ne correspond pas à un code INSEE d'une commune actuelle dont le chef-lieu n'est pas une commune déléguée.
@@ -106,7 +106,7 @@ Le champ "commune_deleguee_insee" correspond au code INSEE de la commune délég
 Cet attribut contiendra la concaténation du type et du nom officiel de la voie en majuscules et minuscules accentuées.
 
 
-### Règles de validation :
+**Règles de validation :**
 
 - La valeur doit contenir au moins 3 caractères : On vérifie si la longueur du champ voie_nom est supérieure ou égale à 3.
 - La valeur doit contenir au maximum 200 caractères : On vérifie si la longueur du champ voie_nom est inférieure ou égale à 200.
@@ -122,7 +122,7 @@ Cet attribut contiendra la concaténation du type et du nom officiel de la voie 
 
 Le champ `lieudit_complement_nom` est utilisé pour fournir un complément d'information sur le lieu-dit associé à l'adresse. Il permet de préciser des informations supplémentaires pour faciliter la localisation de l'adresse.
 
-### Règles de validation :
+**Règles de validation :**
 Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 > Les alternatives régionales sont gérées
@@ -136,7 +136,7 @@ Le champ "numero" est un nombre entier représentant le numéro de l'adresse. Il
 
 >Nom alternative du champ toléré :  `nulmero`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Ne doit pas être vide : On vérifie si le champ numéro est présent et non vide.
 - La valeur doit être correcte : On vérifie si le champ numéro est un nombre entier.
@@ -149,7 +149,7 @@ Le champ "numero" est un nombre entier représentant le numéro de l'adresse. Il
 Le champ "suffixe" est une chaîne de caractères utilisée pour compléter le champ "numero" et permet de distinguer plusieurs adresses ayant le même numéro. Par exemple, 12bis, 12ter, 12A, etc.
 
 
-### Règles de validation :
+**Règles de validation :**
 
 - Le suffixe doit commencer par un chiffre ou une lettre
 - La longueur du suffixe doit être inférieure ou égale à 9 caractères
@@ -180,7 +180,7 @@ Le champ "x" correspond à la coordonnée X en projection Lambert-93 de l'adress
 
 >Nom alternative du champ toléré :  `x_l93`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ x utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
 
@@ -193,7 +193,7 @@ Le champ "y" correspond à la coordonnée Y en projection Lambert-93 de l'adress
 
 >Nom alternative du champ toléré :  `y_l93`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ y utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
 
@@ -206,7 +206,7 @@ Le champ "long" correspond à la longitude en coordonnées géographiques WGS84 
 
 >Nom alternative du champ toléré :  `long_wgs84`, `lon`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ long utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
 
@@ -216,7 +216,7 @@ Le champ "lat" correspond à la latitude en coordonnées géographiques WGS84 de
 
 >Nom alternative du champ toléré :  `lat_wgs84`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ lat utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
 
@@ -229,7 +229,7 @@ Liste des parcelles liées à une adresse.
 
 >Nom alternative du champ toléré :  `cad_parcel`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Pipe en début ou fin de chaîne : On vérifie que le symbole '|' n'est pas utilisé au début ou à la fin de la chaîne de caractères du champ cad_parcelles.
 
@@ -240,7 +240,7 @@ Liste des parcelles liées à une adresse.
 
 Le champ `source` est utilisé pour indiquer l’organisme ayant créé cette adresse.
 
-### Règles de validation :
+**Règles de validation :**
 Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 * * *
@@ -252,7 +252,7 @@ C’est la date de dernière mise à jour connue de la donnée. Cela ne correspo
 
 >Nom alternative du champ toléré :  `date_der_m`, `dmaj`, `date_maj`.
 
-### Règles de validation :
+**Règles de validation :**
 
 - Date invalide : On vérifie que la valeur du champ date_der_maj est une date valide.
 - Date trop ancienne : On vérifie que la date n'est pas trop ancienne (par exemple, avant une certaine année limite).
@@ -278,5 +278,5 @@ Cet attribut indique si la commune (administration ou élus) à d’une manière
 
 Le champ `uid_adresse` est un identifiant unique attribué à chaque adresse.
 
-### Règles de validation :
+**Règles de validation :**
 Aucune règle de validation spécifique n'est appliquée à ce champ.
