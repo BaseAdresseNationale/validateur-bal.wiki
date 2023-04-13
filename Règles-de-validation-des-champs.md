@@ -26,8 +26,8 @@ Voici la liste des champs pour lesquels nous avons fourni une documentation des 
 
 ***
 
-## Clé d’interopérabilité (obligatoire)
-`cle_interop`
+## Clé d’interopérabilité
+`cle_interop` (obligatoire)
 
 La clé d'interopérabilité est une chaîne de caractères unique qui permet d'identifier une adresse de manière non ambiguë. Elle est composée de plusieurs segments, tels que le code commune, le code voie et le numéro d'adresse.
 
@@ -47,8 +47,8 @@ La clé d'interopérabilité est une chaîne de caractères unique qui permet d'
 
 * * *
 
-## Code INSEE de la commune (obligatoire)
-`commune_insee` [Format 1.2]
+## Code INSEE de la commune
+`commune_insee` (obligatoire) [Format 1.2]
 
 Le champ "commune_insee" correspond au code INSEE de la commune dans laquelle se trouve l'adresse.
 
@@ -61,8 +61,8 @@ Le champ "commune_insee" correspond au code INSEE de la commune dans laquelle se
 
 * * *
 
-## Nom de la commune (optionnel)
-`commune_nom`
+## Nom de la commune
+`commune_nom` (optionnel) 
 
 Le champ `commune_nom` est utilisé pour indiquer le nom de la commune associée à l'adresse. Il est utile pour faciliter la compréhension des adresses et éviter les erreurs de localisation.
 
@@ -75,8 +75,8 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 * * *
 
-## Nom de la commune déléguée (optionnel)
-`commune_deleguee_nom` [Format 1.2]
+## Nom de la commune déléguée
+`commune_deleguee_nom` (optionnel) [Format 1.2]
 
 Le champ `commune_deleguee_nom` est utilisé pour indiquer le nom de la commune déléguée associée à l'adresse, si applicable. Il est utile pour faciliter la compréhension des adresses et éviter les erreurs de localisation dans les cas où une commune a été fusionnée avec une autre et a le statut de commune déléguée.
 
@@ -87,8 +87,8 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 * * *
 
-## Code INSEE de la commune déléguée (optionnel)
-`commune_deleguee_insee` [Format 1.2]
+## Code INSEE de la commune déléguée
+`commune_deleguee_insee` (optionnel) [Format 1.2]
 
 Le champ "commune_deleguee_insee" correspond au code INSEE de la commune déléguée associée à l'adresse, si applicable.
 
@@ -100,8 +100,8 @@ Le champ "commune_deleguee_insee" correspond au code INSEE de la commune délég
 
 * * *
 
-## Nom de la voie (obligatoire)
-`voie_nom`
+## Nom de la voie
+`voie_nom` (obligatoire)
 
 Cet attribut contiendra la concaténation du type et du nom officiel de la voie en majuscules et minuscules accentuées.
 
@@ -117,8 +117,8 @@ Cet attribut contiendra la concaténation du type et du nom officiel de la voie 
 
 * * *
 
-## Nom du lieu-dit historique ou complémentaire (optionnel)
-`lieudit_complement_nom` [Format 1.2]
+## Nom du lieu-dit historique ou complémentaire
+`lieudit_complement_nom` (optionnel) [Format 1.2]
 
 Le champ `lieudit_complement_nom` est utilisé pour fournir un complément d'information sur le lieu-dit associé à l'adresse. Il permet de préciser des informations supplémentaires pour faciliter la localisation de l'adresse.
 
@@ -129,8 +129,8 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 * * *
 
-## Numéro (obligatoire)
-`numero`
+## Numéro
+`numero` (obligatoire)
 
 Le champ "numero" est un nombre entier représentant le numéro de l'adresse. Il est utilisé pour identifier un emplacement précis au sein d'une voie.
 
@@ -143,8 +143,8 @@ Le champ "numero" est un nombre entier représentant le numéro de l'adresse. Il
 - Le numéro ne doit pas être préfixé par des zéros : On vérifie si le champ numéro ne commence pas par des zéros (ex: 00123 est invalide).
 - Le numéro doit être compris entre 0 et 9999 (sauf toponyme) : On vérifie si le champ numéro est compris entre 0 et 9999, sauf si la valeur est un toponyme.
 
-## Suffixe (optionnel)
-`suffixe`
+## Suffixe
+`suffixe` (optionnel) 
 
 Le champ "suffixe" est une chaîne de caractères utilisée pour compléter le champ "numero" et permet de distinguer plusieurs adresses ayant le même numéro. Par exemple, 12bis, 12ter, 12A, etc.
 
@@ -156,12 +156,12 @@ Le champ "suffixe" est une chaîne de caractères utilisée pour compléter le c
 
 * * *
 
-## Position (optionnel)
-`position`
+## Position
+`position` (optionnel) 
 
 Le champ `position` représente le type de positionnement de l'adresse.
 
-### Valeurs attendues :
+**Valeurs attendues :**
 - délivrance postale
 - entrée
 - bâtiment
@@ -173,8 +173,8 @@ Le champ `position` représente le type de positionnement de l'adresse.
 
 * * *
 
-## X (optionnel)
-`x`
+## X
+`x` (optionnel) 
 
 Le champ "x" correspond à la coordonnée X en projection Lambert-93 de l'adresse.
 
@@ -186,8 +186,8 @@ Le champ "x" correspond à la coordonnée X en projection Lambert-93 de l'adress
 
 * * *
 
-## Y (optionnel)
-`y`
+## Y
+`y` (optionnel) 
 
 Le champ "y" correspond à la coordonnée Y en projection Lambert-93 de l'adresse.
 
@@ -199,8 +199,8 @@ Le champ "y" correspond à la coordonnée Y en projection Lambert-93 de l'adress
 
 * * *
 
-## Longitude (optionnel)
-`long`
+## Longitude
+`long` (optionnel) 
 
 Le champ "long" correspond à la longitude en coordonnées géographiques WGS84 de l'adresse.
 
@@ -210,8 +210,8 @@ Le champ "long" correspond à la longitude en coordonnées géographiques WGS84 
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ long utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
 
-## Latitude (optionnel)
-`lat`
+## Latitude
+`lat` (optionnel) 
 Le champ "lat" correspond à la latitude en coordonnées géographiques WGS84 de l'adresse.
 
 >Nom alternative du champ toléré :  `lat_wgs84`.
@@ -222,8 +222,8 @@ Le champ "lat" correspond à la latitude en coordonnées géographiques WGS84 de
 
 * * *
 
-## Parcelles cadastrales desservies (optionnel)
-`cad_parcelles` [Format 1.2]
+## Parcelles cadastrales desservies
+`cad_parcelles` (optionnel) [Format 1.2]
 
 Liste des parcelles liées à une adresse.
 
@@ -245,8 +245,8 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 * * *
 
-## Date de dernière mise à jour (optionnel)
-`date_der_maj`
+## Date de dernière mise à jour
+`date_der_maj` (optionnel) 
 
 C’est la date de dernière mise à jour connue de la donnée. Cela ne correspond pas à la date de publication du jeu de données sur internet. Le format est AAAA-MM-JJ.
 
@@ -260,21 +260,21 @@ C’est la date de dernière mise à jour connue de la donnée. Cela ne correspo
 
 * * *
 
-## Certification communale (obligatoire)
-`certification_commune` [Format 1.3]
+## Certification communale
+`certification_commune` (obligatoire) [Format 1.3]
 
 Cet attribut indique si la commune (administration ou élus) à d’une manière ou d’une autre validé l’exactitude des informations de l’adresse décrite SAUF la liste des parcelles cadastrales desservies.
 
 >Nom alternative du champ toléré : pour détecter ce champ : `certification_adresse`.
 
-### Valeurs attendues :
+**Valeurs attendues :**
 - `0` : adresse non certifiée par la commune
 - `1` : adresse certifiée par la commune
 
 * * *
 
-## Identifiant unique d’adresse (optionnel)
-`uid_adresse`
+## Identifiant unique d’adresse
+`uid_adresse` (optionnel) 
 
 Le champ `uid_adresse` est un identifiant unique attribué à chaque adresse.
 
