@@ -234,3 +234,9 @@ Le profil détertermine donc la validité d'un fichier BAL et le même fichier p
 |cle_interop|voie_nom|numero|position|long|lat|x|y|date_der_maj|
 |---|---|---|---|---|---|---|---|---|
 |31591_xxxx_00009|Rue des 3 Places|9|entrée|1.028392|43.111637|539416.13|6225601.11|2020-11-09|
+
+Le tag `field.commune_insee.missing` est remonté par le validateur.
+Le tag `field.commune_insee.missing` est noté comme avertissement par le profil `1.3-relax`
+Le tag `field.commune_insee.missing` est noté comme erreur par le profil `1.3`
+
+Le fichier BAL si dessus est doc valide avec le profil `1.3-relax` et invalidate avec le profil `1.3`
