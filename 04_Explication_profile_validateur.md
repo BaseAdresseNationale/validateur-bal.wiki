@@ -230,5 +230,6 @@ Le profil détertermine donc la validité d'un fichier BAL et le même fichier p
 
 ### Exemple
 
+|-|-|-|-|-|-|-|-|-|-|-|-|-|
 |cle_interop|commune_insee|voie_nom|numero|suffixe|commune_nom|position|long|lat|x|y|source|date_der_maj
 |31591_xxxx_00009|31591|Rue des 3 Places|9||Escoulis|entrée|1.028392|43.111637|539416.13|6225601.11||2020-11-09
