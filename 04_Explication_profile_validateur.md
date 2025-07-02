@@ -226,7 +226,8 @@ Enssemble des avertissements `1.3` +
 
 ## Conclusion
 
-Le profil détertermine donc la validité d'un fichier BAL et le même fichier peut être valide avec le profil `1.3-relax` et invalide avec le profil `1.3`
+Le profil détertermine donc la validité d'un fichier BAL.
+Le même fichier peut être valide avec le profil `1.3-relax` et invalide avec le profil `1.3`
 
 ### Exemple
 
