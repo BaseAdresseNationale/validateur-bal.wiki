@@ -309,7 +309,8 @@ Cet attribut indique si la commune (administration ou élus) à d’une manière
 
 # Règles de validation d'une ligne
 
-`incoherence_numero` Le numéro ne correspond pas à la valeur présente dans la clé : On vérifie que le numero dans la `clef_interop` n'est different de celui du champ `numero`
+`incoherence_numero`
+Le numéro ne correspond pas à la valeur présente dans la clé : On vérifie que le numero dans la `clef_interop` n'est different de celui du champ `numero`
 
 `commune_manquante` Aucun code commune valide n’est renseigné : On vérifie que le code INSEE est renseigné dans la `cle_interop` ou dans `commune_insee`
 
