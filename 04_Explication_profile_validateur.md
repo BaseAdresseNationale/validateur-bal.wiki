@@ -124,7 +124,7 @@ On ne décrit que les profile utilisé pour ne pas surcharger la documentation
 
 #### Erreurs
 
-La liste des erreurs `1.3-relax` +
+Enssemble des erreurs `1.3-relax` +
 
 `rows.empty`,`cle_interop.valeur_manquante`,
 `cle_interop.numero_prefixe_manquant`,
@@ -200,3 +200,18 @@ La liste des erreurs `1.3-relax` +
 `date_der_maj.espaces_debut_fin`,
 `uid_adresse.type_invalide`,
 `uid_adresse.incoherence_ids_ban`
+
+### 1.4
+
+#### Erreurs
+
+Enssemble des erreurs `1.3` +
+
+> `id_ban_commune.type_invalide`,
+> `id_ban_toponyme.type_invalide`,
+> `id_ban_adresse.type_invalide`,
+> `uid_adresse.type_invalide`,
+> `row.lack_of_id_ban`,
+> `rows.multi_id_ban_commune`,
+> `rows.cog_no_match_id_ban_commune`,
+> `rows.every_line_required_id_ban`,
