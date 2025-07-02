@@ -1,6 +1,4 @@
-# Règles de validation des champs
-
-Cette documentation présente les règles de validation pour chaque champ du format BAL.
+# Liste des champs interprété par le validateur
 
 Voici la liste des champs pour lesquels nous avons fourni une documentation des règles de validation :
 
@@ -29,6 +27,8 @@ Voici la liste des champs pour lesquels nous avons fourni une documentation des 
 
 
 > Plus aucun nom de champ alternatifs n'est toléré
+
+# Règles de validation des champs
 
 ***
 
