@@ -4,7 +4,7 @@ Un profil détermine si les warnings remonté par le validateur sont des erreurs
 
 ## Les différents profils
 
-Il y a actuellement 6 profiles pour le validateur:
+Il y a un profil par format de BAL (sauf 2 pour le format 1.3)
 - `1.1-strict`(deprecated)
 - `1.2-strict`(deprecated)
 - `1.3-strict`(deprecated)
@@ -12,7 +12,7 @@ Il y a actuellement 6 profiles pour le validateur:
 - `1.3`
 - `1.4`
 
-Les profiles `deprecated` ne sont plus utilisé en production
+> Les profiles `deprecated` ne sont plus utilisé en production
 
-Les profiles `relax` met en forme le header en miniscule et supprime les espaces de chaques champs
+> Les profiles `relax` met en forme le header en miniscule et supprime les espaces de chaques champs
 
