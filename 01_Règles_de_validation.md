@@ -309,6 +309,6 @@ Cet attribut indique si la commune (administration ou élus) à d’une manière
 
 # Règles de validation d'une ligne
 
-- `incoherence_numero`
-
-Le numéro ne correspond pas à la valeur présente dans la clé
+`incoherence_numero` Le numéro ne correspond pas à la valeur présente dans la clé
+`commune_manquante` Aucun code commune valide n’est renseigné (ni dans la `cle_interop` ni dans `commune_insee`)
+`position_manquante` Position nulle alors qu'il y a un numero (différent de 99999)
