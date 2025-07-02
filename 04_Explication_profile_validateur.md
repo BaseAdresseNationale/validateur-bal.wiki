@@ -1,6 +1,6 @@
-La validation d'un fichier BAL sur la validateur ce fait de paire avec un profile.
+La validation d'un fichier BAL sur la validateur ce fait de paire avec un profil.
 
-Un profile détermine si les warnings remonté par le validateur sont des erreurs, des avertissement ou des informations
+Un profil détermine si les warnings remonté par le validateur sont des erreurs, des avertissement ou des informations
 
 ## Les différents profils
 
