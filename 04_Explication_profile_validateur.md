@@ -16,6 +16,13 @@ Il y a un profil par format de BAL (sauf 2 pour le format 1.3)
 
 > Les profiles `relax` met en forme le header en miniscule et supprime les espaces de chaques champs
 
+Le profil `1.3-relax` est le profil par défaut du programme BAL
+
+A partir de janvier 2026 le profil par défaut sera le `1.3` et le `1.3-relax` sera déprécié
+
+A partir de janvier 2027 le profil par défaut sera le `1.4` et le `1.3` sera déprécié
+
+
 ## Erreur et avertissements des profils
 
 On ne décrit que les profile utilisé pour ne pas surcharger la documentation
