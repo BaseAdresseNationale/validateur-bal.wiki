@@ -123,30 +123,8 @@ On ne décrit que les profile utilisé pour ne pas surcharger la documentation
 ### 1.3
 
 #### Erreurs
-`cle_interop.structure_invalide`,
-`cle_interop.commune_invalide`,
-`cle_interop.numero_invalide`,
-`voie_nom.valeur_manquante`,
-`voie_nom.trop_court`,
-`voie_nom.trop_long`,
-`voie_nom.caractere_invalide`,
-`numero.valeur_manquante`,
-`numero.type_invalide`,
-`numero.trop_grand`,
-`suffixe.debut_invalide`,
-`suffixe.trop_long`,
-`commune_insee.commune_invalide`,
-`x.valeur_invalide`,
-`y.valeur_invalide`,
-`long.valeur_invalide`,
-`lat.valeur_invalide`,
-`row.incoherence_numero`,
-`row.commune_manquante`,
-`row.longlat_vides`,
-`row.longlat_invalides`,
-`row.adresse_incomplete`,
-`field.voie_nom.missing`,
-`field.numero.missing`,
+
+La liste des erreurs `1.3-relax` +
 `rows.empty`,`cle_interop.valeur_manquante`,
 `cle_interop.numero_prefixe_manquant`,
 `cle_interop.casse_invalide`,
