@@ -28,14 +28,14 @@ Voici la liste des champs pour lesquels nous avons fourni une documentation des 
 - certification_commune
 
 
+> Plus aucun nom de champ alternatifs n'est toléré
+
 ***
 
 ## Clé d’interopérabilité
 `cle_interop` (obligatoire)
 
 La clé d'interopérabilité est une chaîne de caractères unique qui permet d'identifier une adresse de manière non ambiguë. Elle est composée de plusieurs segments, tels que le code commune, le code voie et le numéro d'adresse.
-
-> Nom du champ alternatifs tolérées : `cle_intero`, `cle_interro`
 
 **Règles de validation :**
 
