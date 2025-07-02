@@ -2,6 +2,8 @@ La validation d'un fichier BAL sur la validateur ce fait de paire avec un profil
 
 Un profile détermine si les warnings remonté par le validateur sont des erreurs, des avertissement ou des informations
 
+## Les différents profils
+
 Il y a actuellement 6 profiles pour le validateur:
 - `1.1-strict`(deprecated)
 - `1.2-strict`(deprecated)
@@ -13,3 +15,4 @@ Il y a actuellement 6 profiles pour le validateur:
 Les profiles `deprecated` ne sont plus utilisé en production
 
 Les profiles `relax` met en forme le header en miniscule et supprime les espaces de chaques champs
+
