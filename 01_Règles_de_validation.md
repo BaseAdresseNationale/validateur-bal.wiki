@@ -5,6 +5,10 @@ Cette documentation présente les règles de validation pour chaque champ du for
 Voici la liste des champs pour lesquels nous avons fourni une documentation des règles de validation :
 
 - cle_interop
+- uid_adresse
+- id_ban_commune
+- id_ban_toponyme
+- id_ban_adresse
 - commune_insee
 - commune_nom
 - commune_deleguee_insee
@@ -22,7 +26,7 @@ Voici la liste des champs pour lesquels nous avons fourni une documentation des 
 - source
 - date_der_maj
 - certification_commune
-- uid_adresse
+
 
 ***
 
@@ -47,12 +51,62 @@ La clé d'interopérabilité est une chaîne de caractères unique qui permet d'
 
 * * *
 
+## Identifiant unique d’adresse
+`uid_adresse` (optionnel) 
+
+Le champ `uid_adresse` est un identifiant unique attribué à chaque adresse.
+
+**Règles de validation :**
+- La valeur de l'identifiant BAN de la commune est correct : On verifie qu'un uuidv4 précédé de `@c:` en renseigné
+- La valeur de l'identifiant BAN du toponyme est correct : On verifie qu'un uuidv4 précédé de `@v:` en renseigné
+- La valeur de l'identifiant BAN de l'adresse est correct : On verifie qu'un uuidv4 précédé de `@a:` en renseigné
+
+* * *
+
+## Identifiant BAN commune
+`id_ban_commune` (optionnel) 
+
+Le champ `id_ban_commune` est un identifiant unique uuidv4 attribué à chaque commune par la BAN.
+
+**Règles de validation :**
+- La valeur `id_ban_commune` est correct : On verifie que `id_ban_commune` est un uuidv4
+
+* * *
+
+## Identifiant BAN toponyme
+`id_ban_toponyme` (optionnel) 
+
+Le champ `id_ban_toponyme` est un identifiant unique attribué à chaque toponyme (voie).
+
+**Règles de validation :**
+- La valeur `id_ban_toponyme` est correct : On verifie que `id_ban_toponyme` est un uuidv4
+
+* * *
+
+## Identifiant BAN adresse
+`id_ban_adresse` (optionnel) 
+
+Le champ `id_ban_adresse` est un identifiant unique attribué à chaque adresse.
+
+**Règles de validation :**
+- La valeur `id_ban_adresse` est correct : On verifie que `id_ban_adresse` est un uuidv4
+
+
+* * *
+
+## Identifiant BAN commune
+`id_ban_commune` (optionnel) 
+
+Le champ `id_ban_commune` est un identifiant unique attribué à chaque commune par la BAN.
+
+**Règles de validation :**
+- La valeur de l'identifiant BAN de la commune est correct : On verifie que id_ban_commune est un uuidv4
+* * *
+
 ## Code INSEE de la commune
 `commune_insee` (obligatoire) [Format 1.2]
 
 Le champ "commune_insee" correspond au code INSEE de la commune dans laquelle se trouve l'adresse.
-
->Nom alternative du champ toléré :  'commune_in'.
 
 **Règles de validation :**
 
@@ -66,12 +120,22 @@ Le champ "commune_insee" correspond au code INSEE de la commune dans laquelle se
 
 Le champ `commune_nom` est utilisé pour indiquer le nom de la commune associée à l'adresse. Il est utile pour faciliter la compréhension des adresses et éviter les erreurs de localisation.
 
->Nom alternative du champ toléré :  `commune_no`.
 >
 **Règles de validation : **
 Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 > Les alternatives régionales sont gérées
+
+* * *
+
+## Code INSEE de la commune déléguée
+`commune_deleguee_insee` (optionnel) [Format 1.2]
+
+Le champ "commune_deleguee_insee" correspond au code INSEE de la commune déléguée associée à l'adresse, si applicable.
+
+**Règles de validation :**
+
+- La valeur doit être un code INSEE valide ayant existé : On vérifie si le champ commune_deleguee_insee correspond à un code INSEE valide dans la base de données des communes.
 
 * * *
 
@@ -87,19 +151,6 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 * * *
 
-## Code INSEE de la commune déléguée
-`commune_deleguee_insee` (optionnel) [Format 1.2]
-
-Le champ "commune_deleguee_insee" correspond au code INSEE de la commune déléguée associée à l'adresse, si applicable.
-
-**Règles de validation :**
-
-- La valeur doit être un code INSEE valide ayant existé : On vérifie si le champ commune_deleguee_insee correspond à un code INSEE valide dans la base de données des communes.
-- La valeur ne doit pas correspondre à une commune actuelle dont le chef-lieu n'est pas une commune déléguée : On vérifie si le champ commune_deleguee_insee ne correspond pas à un code INSEE d'une commune actuelle dont le chef-lieu n'est pas une commune déléguée.
-- La valeur ne doit pas correspondre à une commune ancienne qui n'a pas le statut de commune déléguée : On vérifie si le champ commune_deleguee_insee ne correspond pas à un code INSEE d'une commune ancienne sans le statut de commune déléguée.
-
-* * *
-
 ## Nom de la voie
 `voie_nom` (obligatoire)
 
@@ -112,6 +163,7 @@ Cet attribut contiendra la concaténation du type et du nom officiel de la voie 
 - La valeur doit contenir au maximum 200 caractères : On vérifie si la longueur du champ voie_nom est inférieure ou égale à 200.
 - La valeur doit être en minuscules : On vérifie si le champ voie_nom est en minuscules.
 - La valeur ne doit pas contenir de tiret bas : On vérifie si le champ voie_nom ne contient pas de caractère tiret bas.
+- La valeur ne doit pas contenir de caractère inconnu : On vérifie si le champ voie_nom ne contient pas de caractère �.
 
 > Les alternatives régionales sont gérées
 
@@ -133,8 +185,6 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 `numero` (obligatoire)
 
 Le champ "numero" est un nombre entier représentant le numéro de l'adresse. Il est utilisé pour identifier un emplacement précis au sein d'une voie.
-
->Nom alternative du champ toléré :  `nulmero`.
 
 **Règles de validation :**
 
@@ -178,8 +228,6 @@ Le champ `position` représente le type de positionnement de l'adresse.
 
 Le champ "x" correspond à la coordonnée X en projection Lambert-93 de l'adresse.
 
->Nom alternative du champ toléré :  `x_l93`.
-
 **Règles de validation :**
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ x utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
@@ -190,8 +238,6 @@ Le champ "x" correspond à la coordonnée X en projection Lambert-93 de l'adress
 `y` (optionnel) 
 
 Le champ "y" correspond à la coordonnée Y en projection Lambert-93 de l'adresse.
-
->Nom alternative du champ toléré :  `y_l93`.
 
 **Règles de validation :**
 
@@ -204,8 +250,6 @@ Le champ "y" correspond à la coordonnée Y en projection Lambert-93 de l'adress
 
 Le champ "long" correspond à la longitude en coordonnées géographiques WGS84 de l'adresse.
 
->Nom alternative du champ toléré :  `long_wgs84`, `lon`.
-
 **Règles de validation :**
 
 - Le séparateur des décimales doit être le point : On vérifie que le champ long utilise un point comme séparateur décimal, et non une virgule ou un autre caractère.
@@ -213,8 +257,6 @@ Le champ "long" correspond à la longitude en coordonnées géographiques WGS84 
 ## Latitude
 `lat` (optionnel) 
 Le champ "lat" correspond à la latitude en coordonnées géographiques WGS84 de l'adresse.
-
->Nom alternative du champ toléré :  `lat_wgs84`.
 
 **Règles de validation :**
 
@@ -226,8 +268,6 @@ Le champ "lat" correspond à la latitude en coordonnées géographiques WGS84 de
 `cad_parcelles` (optionnel) [Format 1.2]
 
 Liste des parcelles liées à une adresse.
-
->Nom alternative du champ toléré :  `cad_parcel`.
 
 **Règles de validation :**
 
@@ -250,8 +290,6 @@ Aucune règle de validation spécifique n'est appliquée à ce champ.
 
 C’est la date de dernière mise à jour connue de la donnée. Cela ne correspond pas à la date de publication du jeu de données sur internet. Le format est AAAA-MM-JJ.
 
->Nom alternative du champ toléré :  `date_der_m`, `dmaj`, `date_maj`.
-
 **Règles de validation :**
 
 - Date invalide : On vérifie que la valeur du champ date_der_maj est une date valide.
@@ -265,18 +303,9 @@ C’est la date de dernière mise à jour connue de la donnée. Cela ne correspo
 
 Cet attribut indique si la commune (administration ou élus) à d’une manière ou d’une autre validé l’exactitude des informations de l’adresse décrite SAUF la liste des parcelles cadastrales desservies.
 
->Nom alternative du champ toléré : pour détecter ce champ : `certification_adresse`.
-
 **Valeurs attendues :**
 - `0` : adresse non certifiée par la commune
 - `1` : adresse certifiée par la commune
 
 * * *
 
-## Identifiant unique d’adresse
-`uid_adresse` (optionnel) 
-
-Le champ `uid_adresse` est un identifiant unique attribué à chaque adresse.
-
-**Règles de validation :**
-Aucune règle de validation spécifique n'est appliquée à ce champ.
