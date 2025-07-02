@@ -10,6 +10,6 @@ Il y a actuellement 6 profiles pour le validateur:
 - `1.3`
 - `1.4`
 
-> Les profiles `deprecated` ne sont plus utilisé en production
+Les profiles `deprecated` ne sont plus utilisé en production
 
-> Les profiles `relax` met en forme le header en miniscule et supprime les espaces de chaques champs
+Les profiles `relax` met en forme le header en miniscule et supprime les espaces de chaques champs
