@@ -207,11 +207,20 @@ Enssemble des erreurs `1.3-relax` +
 
 Enssemble des erreurs `1.3` +
 
-> `id_ban_commune.type_invalide`,
-> `id_ban_toponyme.type_invalide`,
-> `id_ban_adresse.type_invalide`,
-> `uid_adresse.type_invalide`,
-> `row.lack_of_id_ban`,
-> `rows.multi_id_ban_commune`,
-> `rows.cog_no_match_id_ban_commune`,
-> `rows.every_line_required_id_ban`,
+1. `id_ban_commune.type_invalide`,
+1. `id_ban_toponyme.type_invalide`,
+1. `id_ban_adresse.type_invalide`,
+1. `uid_adresse.type_invalide`,
+1. `row.lack_of_id_ban`,
+1. `rows.multi_id_ban_commune`,
+1. `rows.cog_no_match_id_ban_commune`,
+1. `rows.every_line_required_id_ban`,
+***
+
+***
+
+***
+
+***
+
+***
