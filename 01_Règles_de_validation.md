@@ -49,7 +49,7 @@ La clé d'interopérabilité est une chaîne de caractères unique qui permet d'
 
 * * *
 
-## Identifiant unique d’adresse
+## Identifiant unique
 `uid_adresse` (optionnel) 
 
 Le champ `uid_adresse` est un identifiant unique attribué à chaque adresse.
