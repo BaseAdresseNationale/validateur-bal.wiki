@@ -223,3 +223,12 @@ Enssemble des avertissements `1.3` +
 * `field.id_ban_commune.missing`
 * `field.id_ban_toponyme.missing`
 * `field.id_ban_adresse.missing`
+
+## Conclusion
+
+Le profil détertermine donc la validité d'un fichier BAL et le même fichier peut être valide avec le profil `1.3-relax` et invalide avec le profil `1.3`
+
+### Exemple
+
+|cle_interop|commune_insee|voie_nom|numero|suffixe|commune_nom|position|long|lat|x|y|source|date_der_maj
+|31591_xxxx_00009|31591|Rue des 3 Places|9||Escoulis|entrée|1.028392|43.111637|539416.13|6225601.11||2020-11-09
