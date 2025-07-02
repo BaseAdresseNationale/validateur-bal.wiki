@@ -30,8 +30,6 @@ Voici la liste des champs pour lesquels nous avons fourni une documentation des 
 
 # Règles de validation des champs
 
-***
-
 ## Clé d’interopérabilité
 `cle_interop` (obligatoire)
 
