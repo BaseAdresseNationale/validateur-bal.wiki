@@ -54,6 +54,12 @@ Il manque un ou plusieurs ids ban sur la ligne : On vérifie que les champs `id_
 
 * * *
 
+`cog_no_match_id_ban_commune`
+
+Le code_insee ne correspond pas au bon `id_ban_commune` : On vérifie que `id_ban_commune` correspond a celui distribué par la BAN via l'url https://plateforme.adresse.data.gouv.fr/api/district/cog/{codeINSEE}
+
+* * *
+
 # Règles de validation sur plusieurs lignes
 
 `empty`
@@ -65,12 +71,6 @@ Aucune ligne détecté : On vérifie que le fichier ne soit pas vide pour ne pas
 `multi_id_ban_commune`
 
 Il ne peut pas y avoir differents `id_ban_commune` : On vérifie qu'il n'y ai qu'un seul `id_ban_commune` pour toutes les lignes de la BAL
-
-* * *
-
-`cog_no_match_id_ban_commune`
-
-Le code_insee ne correspond pas au bon `id_ban_commune` : On vérifie que `id_ban_commune` correspond a celui distribué par la BAN via l'url https://plateforme.adresse.data.gouv.fr/api/district/cog/{codeINSEE}
 
 * * *
 
